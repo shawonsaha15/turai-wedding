@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Reception — Rohan Saha &amp; Arpita Maheshwari</title>
+  <meta name="description" content="You are cordially invited to the Wedding Reception of Rohan Saha (Turai) & Arpita Maheshwari on Monday, 1st February 2027 at Narayanganj Club Ltd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="back-hub" href="../index.html">&larr; All Events</a>
+  <!-- Fixed Exact-Match Card Background + Animated Extracted Figures -->
+  <div class="scene-bg" aria-hidden="true">
+    <div class="art-stage">
+      <img class="bg-plate" src="./assets/bg-plate.jpg" alt="" />
+
+      <!-- Animated Extracted Figures (Positioned at Exact Image Coordinates) -->
+      <img class="fig fig-branch-left" src="./assets/branch-top-left.png" alt="" />
+      <img class="fig fig-branch-right" src="./assets/branch-top-right.png" alt="" />
+      <img class="fig fig-cypress" src="./assets/cypress-trees.png" alt="" />
+      <img class="fig fig-peacock-tail" src="./assets/peacock-tail.png" alt="" />
+      <img class="fig fig-peacock-body" src="./assets/peacock-body.png" alt="" />
+    </div>
+
+    <!-- Falling Real Leaves & Pink Petals Canvas -->
+    <canvas id="petalsCanvas"></canvas>
+  </div>
+
+  <!-- FRONT ENVELOPE & WAX SEAL OVERLAY -->
+  <section id="envelopeStage" class="envelope-stage" aria-label="Sealed Wedding Reception Envelope">
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-card-peek">
+          <p class="peek-title">Wedding Reception</p>
+          <p class="peek-names">Rohan &amp; Arpita</p>
+        </div>
+        <div class="envelope-pocket-left"></div>
+        <div class="envelope-pocket-right"></div>
+        <div class="envelope-pocket-bottom"></div>
+        <div class="envelope-flap">
+          <div class="flap-inner"></div>
+        </div>
+        <div class="envelope-label">
+          <span class="label-eyebrow">You Are Cordially Invited</span>
+          <span class="label-names">Rohan &amp; Arpita</span>
+          <span class="label-event">Wedding Reception &bull; 1 Feb 2027</span>
+        </div>
+        <button id="waxSealBtn" class="wax-seal" type="button" aria-label="Click wax seal to open wedding reception invitation">
+          <span class="seal-ring"></span>
+          <span class="seal-monogram">R&amp;A</span>
+        </button>
+      </div>
+      <p class="tap-hint" id="tapHint">Tap the wax seal to open</p>
+    </div>
+  </section>
+
+  <!-- SCROLLABLE INVITATION CARD (Revealed After Clicking Wax Seal) -->
+  <main id="invitationMain" class="invitation-main" aria-hidden="true">
+    <div class="card-column">
+      <div class="scroll-cue" id="scrollCue">
+        <span>Scroll to read</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+      </div>
+
+      <!-- SEGMENT 1: Sacred Invocation & Event Title -->
+      <section class="card-segment reveal-segment" data-segment="1">
+        <div class="ganesha-crest" aria-label="Lord Ganesha Emblem">
+          <svg viewBox="0 0 100 100" width="56" height="56" fill="#b48632">
+            <path d="M50 10c-5 0-9 3-10 7 4-1 8 1 10 4 2-3 6-5 10-4-1-4-5-7-10-7zm-18 16c-6 2-10 8-8 14 2 4 6 6 9 5-1-3 0-7 3-9-1-4-2-7-4-10zm36 0c-2 3-3 6-4 10 3 2 4 6 3 9 3 1 7-1 9-5 2-6-2-12-8-14zM50 25c-10 0-17 7-17 16 0 7 4 12 10 15 3 2 5 6 4 10-1 4-5 7-9 7-3 0-5-2-6-4-3 4-2 10 3 13 6 4 15 2 19-4 3-5 3-11 0-16 6-3 10-9 10-15 0-9-7-16-14-16zm-4 11c2 0 3 1 3 3s-1 3-3 3-3-1-3-3 1-3 3-3zm10 0c2 0 3 1 3 3s-1 3-3 3-3-1-3-3 1-3 3-3zm-6 9c4 0 7 3 7 8 0 6-4 12-9 16-3 2-7 1-8-2 3-1 6-5 7-9 1-4 0-8-2-10 1-2 3-3 5-3z" />
+          </svg>
+        </div>
+        <p class="invocation">With the divine blessings of Lord Krishna,</p>
+        <p class="lead-copy">
+          We cordially invite you to<br />
+          grace the auspicious occasion of the
+        </p>
+        <h1 class="event-title">Wedding Reception</h1>
+        <p class="sub-copy">of our beloved only son</p>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 2: The Couple & Parents -->
+      <section class="card-segment reveal-segment" data-segment="2">
+        <h2 class="couple-name">Rohan Saha (Turai)</h2>
+        <p class="with-word">with</p>
+        <h2 class="couple-name">Arpita Maheshwari</h2>
+        <div class="parents-block">
+          <p class="parents-label">Beloved only daughter of</p>
+          <p class="parents-names">Mr. Ashok Maheswari and Mrs. Anita Maheswari</p>
+        </div>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 3: Warm Blessing Message -->
+      <section class="card-segment reveal-segment" data-segment="3">
+        <p class="blessing-note">
+          Your gracious presence and blessings will make<br />
+          this joyous occasion even more memorable.
+        </p>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 4: Date & Time -->
+      <section class="card-segment reveal-segment" data-segment="4">
+        <div class="date-lockup">
+          <div class="date-left">
+            <span class="day-text">Monday</span>
+            <span class="time-text">At 7:30 PM</span>
+          </div>
+          <div class="date-rule" aria-hidden="true"></div>
+          <div class="date-right">
+            <span class="num-text">1<sup class="ord">st</sup></span>
+            <span class="month-text">February 2027</span>
+          </div>
+        </div>
+        <button id="addToCalendarBtn" class="action-pill" type="button">
+          Save Date to Calendar
+        </button>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 5: Venue -->
+      <section class="card-segment reveal-segment" data-segment="5">
+        <p class="venue-script">Venue</p>
+        <h3 class="venue-name">Narayanganj Club Ltd.</h3>
+        <p class="venue-address">Narayanganj, Bangladesh</p>
+        <a
+          class="action-pill"
+          href="https://www.google.com/maps/search/?api=1&query=Narayanganj+Club+Ltd+Narayanganj+Bangladesh"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on Google Maps
+        </a>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 6: RSVP & Regards -->
+      <section class="card-segment reveal-segment" data-segment="6">
+        <p class="rsvp-line">
+          RSVP:
+          <a href="tel:01819217164">01819217164</a>,
+          <a href="tel:01918497979">01918497979</a>
+        </p>
+        <p class="closing-line">We look forward to your gracious presence.</p>
+        <div class="regards-block">
+          <p class="regards-label">With Regards,</p>
+          <p class="regards-names">Debdas Saha &amp; Rita Saha</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
