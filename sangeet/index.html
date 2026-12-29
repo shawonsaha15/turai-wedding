@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engagement &amp; Sangeet — Turai &amp; Arpita</title>
+  <meta name="description" content="You are cordially invited to Turai & Arpita's Engagement & Sangeet Ceremony on 27.01.2027 at Modern Park and Resort, Dhaka-Mawa Hwy-1544." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Back to All Invitations Hub -->
+  <a class="back-hub" href="../index.html">&larr; All Events</a>
+
+  <!-- Fixed Exact-Match Card Background + Animated Extracted Figures -->
+  <div class="scene-bg" aria-hidden="true">
+    <div class="art-stage">
+      <img class="bg-plate" src="./assets/bg-plate.jpg" alt="" />
+
+      <!-- Animated Extracted Figures (Positioned at Exact 914x1280 Coordinates) -->
+      <img class="fig fig-leaves-left" src="./assets/leaves-left.png" alt="" />
+      <img class="fig fig-elephant" src="./assets/elephant.png" alt="" />
+      <img class="fig fig-lotus-bowl" src="./assets/lotus-bowl.png" alt="" />
+      <img class="fig fig-gramophone" src="./assets/gramophone.png" alt="" />
+    </div>
+
+    <!-- Falling Pink Lotus Petals Canvas -->
+    <canvas id="petalsCanvas"></canvas>
+  </div>
+
+  <!-- FRONT ENVELOPE & WAX SEAL OVERLAY -->
+  <section id="envelopeStage" class="envelope-stage" aria-label="Sealed Engagement & Sangeet Envelope">
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-card-peek">
+          <p class="peek-title">Engagement &amp; Sangeet</p>
+          <p class="peek-names">Turai &amp; Arpita</p>
+        </div>
+        <div class="envelope-pocket-left"></div>
+        <div class="envelope-pocket-right"></div>
+        <div class="envelope-pocket-bottom"></div>
+        <div class="envelope-flap">
+          <div class="flap-inner"></div>
+        </div>
+        <div class="envelope-label">
+          <span class="label-eyebrow">Bole Churiyaan Bole Kangana</span>
+          <span class="label-names">Turai &amp; Arpita</span>
+          <span class="label-event">Engagement &amp; Sangeet &bull; 27.01.2027</span>
+        </div>
+        <button id="waxSealBtn" class="wax-seal" type="button" aria-label="Click wax seal to open engagement and sangeet invitation">
+          <span class="seal-ring"></span>
+          <span class="seal-monogram">T&amp;A</span>
+        </button>
+      </div>
+      <p class="tap-hint" id="tapHint">Tap the wax seal to open</p>
+    </div>
+  </section>
+
+  <!-- SCROLLABLE INVITATION CARD (Revealed After Clicking Wax Seal) -->
+  <main id="invitationMain" class="invitation-main" aria-hidden="true">
+    <div class="card-column">
+      <div class="scroll-cue" id="scrollCue">
+        <span>Scroll to read</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+      </div>
+
+      <!-- SEGMENT 1: Musical Opening -->
+      <section class="card-segment reveal-segment" data-segment="1">
+        <h1 class="sangeet-script">
+          Bole Churiyaan<br />
+          Bole Kangana
+        </h1>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 2: Couple & Ceremony Title -->
+      <section class="card-segment reveal-segment" data-segment="2">
+        <h2 class="couple-heading">TURAI &amp; ARPITA&rsquo;S</h2>
+        <p class="ceremony-subtitle">Engagement &amp; Sangeet Ceremony</p>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 3: Venue -->
+      <section class="card-segment reveal-segment" data-segment="3">
+        <p class="venue-copy">
+          Venue: Modern Park and Resort,<br />
+          Dhaka-Mawa Hwy-1544
+        </p>
+        <a
+          class="action-pill"
+          href="https://www.google.com/maps/search/?api=1&query=Modern+Park+and+Resort+Dhaka+Mawa+Hwy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on Google Maps
+        </a>
+      </section>
+
+      <div class="ornament-divider" aria-hidden="true"><span></span></div>
+
+      <!-- SEGMENT 4: Date -->
+      <section class="card-segment reveal-segment" data-segment="4">
+        <p class="date-copy">Date: 27.01.2027</p>
+        <button id="addToCalendarBtn" class="action-pill" type="button">
+          Save Date to Calendar
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
